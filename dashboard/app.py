@@ -156,7 +156,7 @@ def check_api():
 with st.sidebar:
     st.markdown("""
     <div style='text-align:center; padding: 10px 0 20px;'>
-      <img src='app/static/KalasagAI logo.png' style='width:80px; height:80px; object-fit:contain;'>
+      <img src='app/static/KalasagAI_logo.png' style='width:80px; height:80px; object-fit:contain;'>
       <div style='font-size:22px; font-weight:700; color:#fff'>
         Kalasag<span style='color:#1D9E75'>AI</span>
       </div>

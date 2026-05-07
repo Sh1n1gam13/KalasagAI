@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalasagAI — Privacy Policy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0f0d;
+      --surface: #111a15;
+      --border: #1e3028;
+      --green: #00e87a;
+      --green-dim: #00b85f;
+      --green-glow: rgba(0, 232, 122, 0.12);
+      --text: #d4e8dc;
+      --text-muted: #6b8f78;
+      --white: #f0f7f3;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Background grid */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,232,122,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,232,122,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 60px 32px 100px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header */
+    header {
+      margin-bottom: 64px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-glow);
+      border: 1px solid rgba(0,232,122,0.25);
+      border-radius: 100px;
+      padding: 6px 14px;
+      font-family: 'Syne', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 28px;
+    }
+
+    .badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .shield-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dim) 100%);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: 0 0 32px rgba(0,232,122,0.3);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      color: var(--green);
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-top: 12px;
+      font-style: italic;
+    }
+
+    .meta-row {
+      display: flex;
+      gap: 24px;
+      margin-top: 28px;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-item strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* TL;DR Card */
+    .tldr {
+      background: var(--green-glow);
+      border: 1px solid rgba(0,232,122,0.2);
+      border-left: 3px solid var(--green);
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 52px;
+    }
+
+    .tldr-label {
+      font-family: 'Syne', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .tldr p {
+      font-size: 15px;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h2 .section-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--green-glow);
+      border: 1px solid rgba(0,232,122,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    /* Permission table */
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .perm-table th {
+      font-family: 'Syne', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      text-align: left;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .perm-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+
+    .perm-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .perm-table tr:hover td {
+      background: rgba(0,232,122,0.03);
+    }
+
+    .perm-name {
+      font-family: 'DM Sans', monospace;
+      font-size: 13px;
+      color: var(--green);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    /* What we DON'T collect list */
+    .no-collect {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .no-collect li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .no-collect li::before {
+      content: '✕';
+      color: #ff4d6d;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .yes-collect li::before {
+      content: '✓';
+      color: var(--green) !important;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 80px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: gap;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      font-family: 'Syne', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .footer-brand span {
+      color: var(--green);
+    }
+
+    .footer-flag {
+      font-size: 20px;
+    }
+
+    .contact-link {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .contact-link a {
+      color: var(--green);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(0,232,122,0.3);
+      padding-bottom: 1px;
+      transition: border-color 0.2s;
+    }
+
+    .contact-link a:hover {
+      border-color: var(--green);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="badge">Privacy Policy</div>
+      <div class="logo">
+        <div class="shield-icon">🛡️</div>
+        <div>
+          <h1><span>Kalasag</span>AI</h1>
+        </div>
+      </div>
+      <p class="subtitle">The ancient Filipino warrior shield, reimagined for the digital age.</p>
+      <div class="meta-row">
+        <div class="meta-item">📅 <strong>Effective:</strong> May 7, 2026</div>
+        <div class="meta-item">👤 <strong>Developer:</strong> Brent Warren M. Morta</div>
+        <div class="meta-item">🇵🇭 <strong>Made in the Philippines</strong></div>
+      </div>
+    </header>
+
+    <div class="tldr">
+      <div class="tldr-label">TL;DR — Plain English Summary</div>
+      <p>KalasagAI analyzes URLs to protect you from phishing and scam sites. <strong>We do not collect, store, or sell any personal information.</strong> The extension works locally on your browser and only sends URLs to our backend for threat analysis — nothing else.</p>
+    </div>
+
+    <section>
+      <h2><span class="section-num">1</span> What KalasagAI Does</h2>
+      <p>KalasagAI is a Chrome browser extension that protects Filipino users from phishing and scam websites in real time. It uses a machine learning model (Random Forest, 97.33% accuracy) to classify websites as safe or malicious — with special attention to threats targeting GCash and Maya users.</p>
+      <p>The extension is composed of: a browser extension (JavaScript), a backend API (FastAPI/Python), a machine learning model (Scikit-learn), and a threat dashboard (Streamlit).</p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">2</span> Data We Collect</h2>
+      <p>To perform threat analysis, KalasagAI processes the following <strong>only when you visit a website:</strong></p>
+      <ul class="no-collect yes-collect">
+        <li>The URL of the page you are visiting (sent to our local API for ML analysis)</li>
+        <li>Derived URL features (e.g., length, HTTPS status, subdomain count) used by the model</li>
+        <li>Threat classification result (safe / suspicious / phishing) stored locally in your browser</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="section-num">3</span> Data We Do NOT Collect</h2>
+      <ul class="no-collect">
+        <li>Your name, email address, or any personally identifiable information</li>
+        <li>Your passwords, banking credentials, or financial data</li>
+        <li>Your browsing history or any URLs beyond the active tab being analyzed</li>
+        <li>Cookies or session data from websites you visit</li>
+        <li>Your location or device identifiers</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="section-num">4</span> Permissions Explained</h2>
+      <table class="perm-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why It's Needed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="perm-name">tabs</span></td>
+            <td>To read the URL of the tab you are currently viewing so it can be analyzed for threats.</td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">activeTab</span></td>
+            <td>To access only the currently active tab — not your full tab history.</td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">webNavigation</span></td>
+            <td>To detect when you navigate to a new page so analysis runs automatically in real time.</td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">storage</span></td>
+            <td>To save your local settings and a history of threat detections inside your own browser only.</td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">&lt;all_urls&gt;</span></td>
+            <td>Required to analyze every website you visit for phishing indicators. Without this, the extension cannot protect you on any site.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2><span class="section-num">5</span> Data Storage & Sharing</h2>
+      <p>All threat detection results are stored <strong>locally in your browser</strong> using Chrome's storage API. This data never leaves your device unless you explicitly export it from the dashboard.</p>
+      <p><strong>We do not share any data with third parties.</strong> KalasagAI has no advertising partners, analytics providers, or data brokers.</p>
+      <p>The backend API runs locally (on your machine or a self-hosted server) and does not transmit data to any external cloud service.</p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">6</span> Children's Privacy</h2>
+      <p>KalasagAI is not directed at children under 13 years of age. We do not knowingly collect any information from children.</p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">7</span> Changes to This Policy</h2>
+      <p>If this privacy policy changes, the updated version will be published at this URL with a new effective date. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <section>
+      <h2><span class="section-num">8</span> Contact</h2>
+      <p>For questions or concerns about this privacy policy, please contact the developer directly:</p>
+      <p class="contact-link">📧 <a href="mailto:your-brentzy013@gmail.com">brentzy013@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <div class="footer-brand"><span>Kalasag</span>AI — Built for Filipinos 🇵🇭</div>
+      <div class="contact-link">by Brent Warren M. Morta</div>
+    </footer>
+
+  </div>
+</body>
+</html>
